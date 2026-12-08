@@ -1,4 +1,4 @@
-k# STM32F401RCT6 Bare-Metal Boilerplate
+## STM32F401RCT6 Bare-Metal Boilerplate
 
 Minimalist bare-metal C project template for **STM32F401RCT6** using CMSIS and CMake (no HAL/LL).
 
